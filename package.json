@@ -37,7 +37,7 @@
     "eslint": "^10.15.0",
     "nuxt-skill-hub": "0.3.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite-doctor": "0.1.5",
+    "vite-doctor": "0.2.0",
     "vue-tsc": "^3.3.14"
   },
   "devEngines": {
